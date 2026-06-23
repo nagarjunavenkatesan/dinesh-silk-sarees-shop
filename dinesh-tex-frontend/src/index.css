@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { @apply antialiased; }
+  body {
+    @apply bg-cream-50 font-poppins text-gray-800;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4, h5, h6 { @apply font-playfair; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-maroon-900 hover:bg-maroon-800 text-white font-poppins font-medium px-8 py-3.5 rounded-xl transition-all duration-300 tracking-wide text-sm;
+  }
+  .btn-gold {
+    @apply bg-gold-500 hover:bg-gold-400 text-maroon-900 font-poppins font-bold px-8 py-3.5 rounded-xl transition-all duration-300 tracking-wide text-sm shadow-lg shadow-gold-500/25 hover:shadow-gold-400/40;
+  }
+  .btn-outline {
+    @apply border-2 border-gold-500/50 text-gold-500 hover:bg-gold-500 hover:text-maroon-900 hover:border-gold-500 font-poppins font-medium px-8 py-3.5 rounded-xl transition-all duration-300 tracking-wide text-sm backdrop-blur-sm;
+  }
+  .input-field {
+    @apply w-full px-5 py-3.5 border-2 border-gray-100 rounded-xl focus:outline-none focus:border-gold-500 focus:ring-4 focus:ring-gold-500/10 transition-all font-poppins text-sm bg-gray-50/50;
+  }
+  .section-title {
+    @apply font-playfair text-4xl md:text-5xl text-maroon-900 text-center mb-3;
+  }
+  .gold-line {
+    @apply w-20 h-1 mx-auto mb-6 rounded-full;
+    background: linear-gradient(135deg, #B8860B, #FFD700, #B8860B);
+  }
+  .card-hover {
+    @apply transition-all duration-500 hover:shadow-2xl hover:-translate-y-2;
+  }
+}
+
+@keyframes particle {
+  0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-100vh) rotate(720deg); opacity: 0; }
+}
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.05); }
+}
+@keyframes morph {
+  0%, 100% { border-radius: 60% 40% 30% 70%/60% 30% 70% 40%; }
+  50% { border-radius: 30% 60% 70% 40%/50% 60% 30% 60%; }
+}
+@keyframes gradient {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #fff8dc; }
+::-webkit-scrollbar-thumb { background: #d4af37; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #b8860b; }
+::selection { background: rgba(212,175,55,0.3); color: #8B0000; }

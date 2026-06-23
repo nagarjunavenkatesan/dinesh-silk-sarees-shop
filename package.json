@@ -1,0 +1,12 @@
+{
+  "name": "dinesh-tex",
+  "version": "1.0.0",
+  "description": "Dinesh Tex - Premium Tamil Silk Saree E-commerce",
+  "scripts": {
+    "dev": "node kill-port.js && concurrently --kill-others-on-fail \"node dinesh-tex-backend/server.js\" \"cd dinesh-tex-frontend && npx vite --host\"",
+    "start": "node kill-port.js && concurrently --kill-others-on-fail \"node dinesh-tex-backend/server.js\" \"cd dinesh-tex-frontend && npx vite --host\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

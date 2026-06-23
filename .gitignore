@@ -1,0 +1,10 @@
+node_modules/
+.env
+uploads/
+certs/key.pem
+certs/cert.pem
+*.log
+vite.log
+vite.err
+.DS_Store
+dist/
